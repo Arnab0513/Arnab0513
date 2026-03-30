@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 🔭 I’m currently working on<br>Building full-stack web applications, exploring AI/ML, and creating digital products with practical use<br><br>👯 I’m looking to collaborate on<br>Web development, AI/ML, and creative tech projects that solve real-world problems<br><br>🤝 I’m looking for help with<br>Advanced backend development, system design, and deploying scalable applications<br><br>🌱 I’m currently learning<br>Data Structures & Algorithms, Machine Learning, backend development, and modern web technologies<br><br>💬 Ask me about<br>Web development, AI basics, project building, freelancing, and design work<br><br>⚡ Fun fact<br>I blend tech and creativity—developing applications while also running a design business and creating digital content
 
 
